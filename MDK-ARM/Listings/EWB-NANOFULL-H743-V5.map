@@ -1,0 +1,378 @@
+Component: Arm Compiler for Embedded 6.21 Tool: armlink [5ec1fa00]
+
+==============================================================================
+
+Section Cross References
+
+    loader_src.o(.text) refers to system_stm32h7xx.o(.text) for SystemInit
+    loader_src.o(.text) refers to systemconfig.o(.text) for SystemClock_Config
+    loader_src.o(.text) refers to qspi_w25q64.o(.text) for QSPI_W25Qxx_Init
+    loader_src.o(.ARM.exidx) refers to loader_src.o(.text) for [Anonymous Symbol]
+    systemconfig.o(.text) refers to memseta.o(.text) for __aeabi_memclr4
+    systemconfig.o(.text) refers to stm32h7xx_hal_rcc.o(.text) for HAL_RCC_OscConfig
+    systemconfig.o(.ARM.exidx) refers to systemconfig.o(.text) for [Anonymous Symbol]
+    qspi_w25q64.o(.text) refers to stm32h7xx_hal_gpio.o(.text) for HAL_GPIO_Init
+    qspi_w25q64.o(.text) refers to qspi_w25q64.o(.bss.hqspi) for hqspi
+    qspi_w25q64.o(.text) refers to memseta.o(.text) for __aeabi_memclr4
+    qspi_w25q64.o(.text) refers to stm32h7xx_hal_qspi.o(.text) for HAL_QSPI_DeInit
+    qspi_w25q64.o(.ARM.exidx) refers to qspi_w25q64.o(.text) for [Anonymous Symbol]
+    stm32h7xx_hal.o(.text) refers to stm32h7xx_hal_cortex.o(.text) for HAL_NVIC_SetPriorityGrouping
+    stm32h7xx_hal.o(.text) refers to stm32h7xx_hal_rcc.o(.text) for HAL_RCC_GetSysClockFreq
+    stm32h7xx_hal.o(.text) refers to system_stm32h7xx.o(.rodata.D1CorePrescTable) for D1CorePrescTable
+    stm32h7xx_hal.o(.text) refers to system_stm32h7xx.o(.data..L_MergedGlobals) for SystemD2Clock
+    stm32h7xx_hal.o(.text) refers to systemconfig.o(.text) for HAL_InitTick
+    stm32h7xx_hal.o(.text) refers to stm32h7xx_hal.o(.data..L_MergedGlobals) for .L_MergedGlobals
+    stm32h7xx_hal.o(.text) refers to stm32h7xx_hal.o(.bss.uwTick) for uwTick
+    stm32h7xx_hal.o(.ARM.exidx) refers to stm32h7xx_hal.o(.text) for [Anonymous Symbol]
+    stm32h7xx_hal_rcc.o(.text) refers to stm32h7xx_hal.o(.text) for HAL_GetTick
+    stm32h7xx_hal_rcc.o(.text) refers to system_stm32h7xx.o(.data..L_MergedGlobals) for SystemCoreClock
+    stm32h7xx_hal_rcc.o(.text) refers to stm32h7xx_hal.o(.data..L_MergedGlobals) for uwTickPrio
+    stm32h7xx_hal_rcc.o(.text) refers to systemconfig.o(.text) for HAL_InitTick
+    stm32h7xx_hal_rcc.o(.text) refers to system_stm32h7xx.o(.rodata.D1CorePrescTable) for D1CorePrescTable
+    stm32h7xx_hal_rcc.o(.text) refers to stm32h7xx_hal_gpio.o(.text) for HAL_GPIO_Init
+    stm32h7xx_hal_rcc.o(.ARM.exidx) refers to stm32h7xx_hal_rcc.o(.text) for [Anonymous Symbol]
+    stm32h7xx_hal_gpio.o(.ARM.exidx) refers to stm32h7xx_hal_gpio.o(.text) for [Anonymous Symbol]
+    stm32h7xx_hal_cortex.o(.ARM.exidx) refers to stm32h7xx_hal_cortex.o(.text) for [Anonymous Symbol]
+    stm32h7xx_hal_qspi.o(.text) refers to stm32h7xx_hal.o(.text) for HAL_GetTick
+    stm32h7xx_hal_qspi.o(.text) refers to qspi_w25q64.o(.text) for HAL_QSPI_MspInit
+    stm32h7xx_hal_qspi.o(.ARM.exidx) refers to stm32h7xx_hal_qspi.o(.text) for [Anonymous Symbol]
+    system_stm32h7xx.o(.text) refers to system_stm32h7xx.o(.rodata.D1CorePrescTable) for D1CorePrescTable
+    system_stm32h7xx.o(.text) refers to system_stm32h7xx.o(.data..L_MergedGlobals) for .L_MergedGlobals
+    system_stm32h7xx.o(.ARM.exidx) refers to system_stm32h7xx.o(.text) for [Anonymous Symbol]
+
+
+==============================================================================
+
+Removing Unused exception sections from the image.
+
+    Removing loader_src.o(.ARM.exidx), (56 bytes).
+    Removing systemconfig.o(.ARM.exidx), (16 bytes).
+    Removing qspi_w25q64.o(.ARM.exidx), (136 bytes).
+    Removing stm32h7xx_hal.o(.ARM.exidx), (416 bytes).
+    Removing stm32h7xx_hal_rcc.o(.ARM.exidx), (112 bytes).
+    Removing stm32h7xx_hal_gpio.o(.ARM.exidx), (64 bytes).
+    Removing stm32h7xx_hal_cortex.o(.ARM.exidx), (160 bytes).
+    Removing stm32h7xx_hal_qspi.o(.ARM.exidx), (232 bytes).
+    Removing system_stm32h7xx.o(.ARM.exidx), (16 bytes).
+
+9 unused section(s) (total 1208 bytes) removed from the image.
+
+==============================================================================
+
+Image Symbol Table
+
+    Local Symbols
+
+    Symbol Name                              Value     Ov Type        Size  Object(Section)
+
+    ../clib/microlib/string/memset.c         0x00000000   Number         0  memseta.o ABSOLUTE
+    Dev_Inf.c                                0x00000000   Number         0  dev_inf.o ABSOLUTE
+    Loader_Src.c                             0x00000000   Number         0  loader_src.o ABSOLUTE
+    SystemConfig.c                           0x00000000   Number         0  systemconfig.o ABSOLUTE
+    dc.s                                     0x00000000   Number         0  dc.o ABSOLUTE
+    qspi_w25q64.c                            0x00000000   Number         0  qspi_w25q64.o ABSOLUTE
+    stm32h7xx_hal.c                          0x00000000   Number         0  stm32h7xx_hal.o ABSOLUTE
+    stm32h7xx_hal_cortex.c                   0x00000000   Number         0  stm32h7xx_hal_cortex.o ABSOLUTE
+    stm32h7xx_hal_gpio.c                     0x00000000   Number         0  stm32h7xx_hal_gpio.o ABSOLUTE
+    stm32h7xx_hal_qspi.c                     0x00000000   Number         0  stm32h7xx_hal_qspi.o ABSOLUTE
+    stm32h7xx_hal_rcc.c                      0x00000000   Number         0  stm32h7xx_hal_rcc.o ABSOLUTE
+    system_stm32h7xx.c                       0x00000000   Number         0  system_stm32h7xx.o ABSOLUTE
+    [Anonymous Symbol]                       0x24000000   Section        0  loader_src.o(.text)
+    [Anonymous Symbol]                       0x24000220   Section        0  systemconfig.o(.text)
+    [Anonymous Symbol]                       0x24000308   Section        0  qspi_w25q64.o(.text)
+    [Anonymous Symbol]                       0x24001068   Section        0  stm32h7xx_hal.o(.text)
+    [Anonymous Symbol]                       0x24001740   Section        0  stm32h7xx_hal_rcc.o(.text)
+    [Anonymous Symbol]                       0x24002258   Section        0  stm32h7xx_hal_gpio.o(.text)
+    [Anonymous Symbol]                       0x240025b8   Section        0  stm32h7xx_hal_cortex.o(.text)
+    __NVIC_SystemReset                       0x24002699   Thumb Code    42  stm32h7xx_hal_cortex.o(.text)
+    [Anonymous Symbol]                       0x240028d0   Section        0  stm32h7xx_hal_qspi.o(.text)
+    QSPI_Config                              0x24002a51   Thumb Code   546  stm32h7xx_hal_qspi.o(.text)
+    [Anonymous Symbol]                       0x24003308   Section        0  system_stm32h7xx.o(.text)
+    .text                                    0x24003520   Section        0  memseta.o(.text)
+    .L_MergedGlobals                         0x24003558   Data           8  stm32h7xx_hal.o(.data..L_MergedGlobals)
+    .L_MergedGlobals                         0x24003560   Data           8  system_stm32h7xx.o(.data..L_MergedGlobals)
+
+    Global Symbols
+
+    Symbol Name                              Value     Ov Type        Size  Object(Section)
+
+    BuildAttributes$$THM_ISAv4$E$P$D$K$B$S$7EM$VFPv5_D16$PE$PLD8$A:L22UL41UL21$X:L11$S22US41US21$IEEE1$IW$RWPI$USESV6$~STKCKD$USESV7$~SHL$OTIME$ROPI$MICROLIB$REQ8$PRES8$EABIv2 0x00000000   Number         0  anon$$obj.o ABSOLUTE
+    Init                                     0x24000001   Thumb Code    18  loader_src.o(.text)
+    Read                                     0x24000019   Thumb Code    24  loader_src.o(.text)
+    Write                                    0x24000031   Thumb Code    24  loader_src.o(.text)
+    MassErase                                0x24000049   Thumb Code    14  loader_src.o(.text)
+    SectorErase                              0x24000059   Thumb Code    60  loader_src.o(.text)
+    CheckSum                                 0x24000099   Thumb Code   288  loader_src.o(.text)
+    Verify                                   0x240001b9   Thumb Code   102  loader_src.o(.text)
+    HAL_InitTick                             0x24000221   Thumb Code     4  systemconfig.o(.text)
+    SystemClock_Config                       0x24000229   Thumb Code   224  systemconfig.o(.text)
+    HAL_QSPI_MspInit                         0x24000309   Thumb Code   292  qspi_w25q64.o(.text)
+    MX_QUADSPI_Init                          0x24000431   Thumb Code   118  qspi_w25q64.o(.text)
+    QSPI_W25Qxx_Init                         0x240004a9   Thumb Code   126  qspi_w25q64.o(.text)
+    QSPI_W25Qxx_QuadEnable                   0x24000529   Thumb Code   298  qspi_w25q64.o(.text)
+    QSPI_W25Qxx_SetADP                       0x24000659   Thumb Code   294  qspi_w25q64.o(.text)
+    QSPI_W25Qxx_AutoPollingMemReady          0x24000781   Thumb Code    90  qspi_w25q64.o(.text)
+    QSPI_W25Qxx_Reset                        0x240007e1   Thumb Code   244  qspi_w25q64.o(.text)
+    QSPI_W25Qxx_ReadID                       0x240008d9   Thumb Code   106  qspi_w25q64.o(.text)
+    QSPI_W25Qxx_MemoryMappedMode             0x24000949   Thumb Code   130  qspi_w25q64.o(.text)
+    QSPI_W25Qxx_WriteEnable                  0x240009d1   Thumb Code   128  qspi_w25q64.o(.text)
+    QSPI_W25Qxx_SectorErase                  0x24000a51   Thumb Code   252  qspi_w25q64.o(.text)
+    QSPI_W25Qxx_BlockErase_32K               0x24000b51   Thumb Code   252  qspi_w25q64.o(.text)
+    QSPI_W25Qxx_BlockErase_64K               0x24000c51   Thumb Code   252  qspi_w25q64.o(.text)
+    QSPI_W25Qxx_ChipErase                    0x24000d51   Thumb Code   232  qspi_w25q64.o(.text)
+    QSPI_W25Qxx_WritePage                    0x24000e39   Thumb Code   284  qspi_w25q64.o(.text)
+    QSPI_W25Qxx_WriteBuffer                  0x24000f59   Thumb Code    76  qspi_w25q64.o(.text)
+    QSPI_W25Qxx_ReadBuffer                   0x24000fa9   Thumb Code   188  qspi_w25q64.o(.text)
+    HAL_Init                                 0x24001069   Thumb Code   106  stm32h7xx_hal.o(.text)
+    HAL_MspInit                              0x24001131   Thumb Code     2  stm32h7xx_hal.o(.text)
+    HAL_DeInit                               0x24001139   Thumb Code   114  stm32h7xx_hal.o(.text)
+    HAL_MspDeInit                            0x240011b1   Thumb Code     2  stm32h7xx_hal.o(.text)
+    HAL_IncTick                              0x240011b9   Thumb Code    32  stm32h7xx_hal.o(.text)
+    HAL_GetTick                              0x240011d9   Thumb Code    14  stm32h7xx_hal.o(.text)
+    HAL_GetTickPrio                          0x240011e9   Thumb Code    14  stm32h7xx_hal.o(.text)
+    HAL_SetTickFreq                          0x240011f9   Thumb Code    44  stm32h7xx_hal.o(.text)
+    HAL_GetTickFreq                          0x24001229   Thumb Code    14  stm32h7xx_hal.o(.text)
+    HAL_Delay                                0x24001239   Thumb Code    40  stm32h7xx_hal.o(.text)
+    HAL_SuspendTick                          0x24001261   Thumb Code    18  stm32h7xx_hal.o(.text)
+    HAL_ResumeTick                           0x24001279   Thumb Code    18  stm32h7xx_hal.o(.text)
+    HAL_GetHalVersion                        0x24001291   Thumb Code     8  stm32h7xx_hal.o(.text)
+    HAL_GetREVID                             0x24001299   Thumb Code    14  stm32h7xx_hal.o(.text)
+    HAL_GetDEVID                             0x240012a9   Thumb Code    16  stm32h7xx_hal.o(.text)
+    HAL_GetUIDw0                             0x240012b9   Thumb Code    12  stm32h7xx_hal.o(.text)
+    HAL_GetUIDw1                             0x240012c9   Thumb Code    12  stm32h7xx_hal.o(.text)
+    HAL_GetUIDw2                             0x240012d9   Thumb Code    12  stm32h7xx_hal.o(.text)
+    HAL_SYSCFG_VREFBUF_VoltageScalingConfig  0x240012e9   Thumb Code    20  stm32h7xx_hal.o(.text)
+    HAL_SYSCFG_VREFBUF_HighImpedanceConfig   0x24001301   Thumb Code    20  stm32h7xx_hal.o(.text)
+    HAL_SYSCFG_VREFBUF_TrimmingConfig        0x24001319   Thumb Code    20  stm32h7xx_hal.o(.text)
+    HAL_SYSCFG_EnableVREFBUF                 0x24001331   Thumb Code    48  stm32h7xx_hal.o(.text)
+    HAL_SYSCFG_DisableVREFBUF                0x24001361   Thumb Code    18  stm32h7xx_hal.o(.text)
+    HAL_SYSCFG_ETHInterfaceSelect            0x24001379   Thumb Code    20  stm32h7xx_hal.o(.text)
+    HAL_SYSCFG_AnalogSwitchConfig            0x24001391   Thumb Code    20  stm32h7xx_hal.o(.text)
+    HAL_SYSCFG_EnableBOOST                   0x240013a9   Thumb Code    18  stm32h7xx_hal.o(.text)
+    HAL_SYSCFG_DisableBOOST                  0x240013c1   Thumb Code    18  stm32h7xx_hal.o(.text)
+    HAL_SYSCFG_CM7BootAddConfig              0x240013d9   Thumb Code    34  stm32h7xx_hal.o(.text)
+    HAL_EnableCompensationCell               0x24001401   Thumb Code    18  stm32h7xx_hal.o(.text)
+    HAL_DisableCompensationCell              0x24001419   Thumb Code    18  stm32h7xx_hal.o(.text)
+    HAL_SYSCFG_EnableIOSpeedOptimize         0x24001431   Thumb Code    18  stm32h7xx_hal.o(.text)
+    HAL_SYSCFG_DisableIOSpeedOptimize        0x24001449   Thumb Code    18  stm32h7xx_hal.o(.text)
+    HAL_SYSCFG_CompensationCodeSelect        0x24001461   Thumb Code    20  stm32h7xx_hal.o(.text)
+    HAL_SYSCFG_CompensationCodeConfig        0x24001479   Thumb Code    24  stm32h7xx_hal.o(.text)
+    HAL_DBGMCU_EnableDBGSleepMode            0x24001491   Thumb Code    18  stm32h7xx_hal.o(.text)
+    HAL_DBGMCU_DisableDBGSleepMode           0x240014a9   Thumb Code    18  stm32h7xx_hal.o(.text)
+    HAL_DBGMCU_EnableDBGStopMode             0x240014c1   Thumb Code    18  stm32h7xx_hal.o(.text)
+    HAL_DBGMCU_DisableDBGStopMode            0x240014d9   Thumb Code    18  stm32h7xx_hal.o(.text)
+    HAL_DBGMCU_EnableDBGStandbyMode          0x240014f1   Thumb Code    18  stm32h7xx_hal.o(.text)
+    HAL_DBGMCU_DisableDBGStandbyMode         0x24001509   Thumb Code    18  stm32h7xx_hal.o(.text)
+    HAL_EnableDomain3DBGStopMode             0x24001521   Thumb Code    18  stm32h7xx_hal.o(.text)
+    HAL_DisableDomain3DBGStopMode            0x24001539   Thumb Code    18  stm32h7xx_hal.o(.text)
+    HAL_EnableDomain3DBGStandbyMode          0x24001551   Thumb Code    18  stm32h7xx_hal.o(.text)
+    HAL_DisableDomain3DBGStandbyMode         0x24001569   Thumb Code    18  stm32h7xx_hal.o(.text)
+    HAL_SetFMCMemorySwappingConfig           0x24001581   Thumb Code    20  stm32h7xx_hal.o(.text)
+    HAL_GetFMCMemorySwappingConfig           0x24001599   Thumb Code    16  stm32h7xx_hal.o(.text)
+    HAL_EXTI_EdgeConfig                      0x240015a9   Thumb Code    82  stm32h7xx_hal.o(.text)
+    HAL_EXTI_GenerateSWInterrupt             0x24001601   Thumb Code    28  stm32h7xx_hal.o(.text)
+    HAL_EXTI_D1_ClearFlag                    0x24001621   Thumb Code    26  stm32h7xx_hal.o(.text)
+    HAL_EXTI_D1_EventInputConfig             0x24001641   Thumb Code   148  stm32h7xx_hal.o(.text)
+    HAL_EXTI_D3_EventInputConfig             0x240016d9   Thumb Code    98  stm32h7xx_hal.o(.text)
+    HAL_RCC_DeInit                           0x24001741   Thumb Code   460  stm32h7xx_hal_rcc.o(.text)
+    HAL_RCC_OscConfig                        0x24001911   Thumb Code   560  stm32h7xx_hal_rcc.o(.text)
+    HAL_RCC_ClockConfig                      0x24001b41   Thumb Code   614  stm32h7xx_hal_rcc.o(.text)
+    HAL_RCC_GetSysClockFreq                  0x24001da9   Thumb Code   264  stm32h7xx_hal_rcc.o(.text)
+    HAL_RCC_MCOConfig                        0x24001ec1   Thumb Code   164  stm32h7xx_hal_rcc.o(.text)
+    HAL_RCC_EnableCSS                        0x24001f69   Thumb Code    18  stm32h7xx_hal_rcc.o(.text)
+    HAL_RCC_DisableCSS                       0x24001f81   Thumb Code    18  stm32h7xx_hal_rcc.o(.text)
+    HAL_RCC_GetHCLKFreq                      0x24001f99   Thumb Code    82  stm32h7xx_hal_rcc.o(.text)
+    HAL_RCC_GetPCLK1Freq                     0x24001ff1   Thumb Code   102  stm32h7xx_hal_rcc.o(.text)
+    HAL_RCC_GetPCLK2Freq                     0x24002059   Thumb Code   102  stm32h7xx_hal_rcc.o(.text)
+    HAL_RCC_GetOscConfig                     0x240020c1   Thumb Code   278  stm32h7xx_hal_rcc.o(.text)
+    HAL_RCC_GetClockConfig                   0x240021d9   Thumb Code    88  stm32h7xx_hal_rcc.o(.text)
+    HAL_RCC_NMI_IRQHandler                   0x24002231   Thumb Code    30  stm32h7xx_hal_rcc.o(.text)
+    HAL_RCC_CSSCallback                      0x24002251   Thumb Code     2  stm32h7xx_hal_rcc.o(.text)
+    HAL_GPIO_Init                            0x24002259   Thumb Code   470  stm32h7xx_hal_gpio.o(.text)
+    HAL_GPIO_DeInit                          0x24002431   Thumb Code   264  stm32h7xx_hal_gpio.o(.text)
+    HAL_GPIO_ReadPin                         0x24002539   Thumb Code    10  stm32h7xx_hal_gpio.o(.text)
+    HAL_GPIO_WritePin                        0x24002549   Thumb Code    10  stm32h7xx_hal_gpio.o(.text)
+    HAL_GPIO_TogglePin                       0x24002559   Thumb Code    14  stm32h7xx_hal_gpio.o(.text)
+    HAL_GPIO_LockPin                         0x24002569   Thumb Code    44  stm32h7xx_hal_gpio.o(.text)
+    HAL_GPIO_EXTI_IRQHandler                 0x24002599   Thumb Code    20  stm32h7xx_hal_gpio.o(.text)
+    HAL_GPIO_EXTI_Callback                   0x240025b1   Thumb Code     2  stm32h7xx_hal_gpio.o(.text)
+    HAL_NVIC_SetPriorityGrouping             0x240025b9   Thumb Code    32  stm32h7xx_hal_cortex.o(.text)
+    HAL_NVIC_SetPriority                     0x240025d9   Thumb Code    90  stm32h7xx_hal_cortex.o(.text)
+    HAL_NVIC_EnableIRQ                       0x24002639   Thumb Code    34  stm32h7xx_hal_cortex.o(.text)
+    HAL_NVIC_DisableIRQ                      0x24002661   Thumb Code    42  stm32h7xx_hal_cortex.o(.text)
+    HAL_NVIC_SystemReset                     0x24002691   Thumb Code     4  stm32h7xx_hal_cortex.o(.text)
+    HAL_SYSTICK_Config                       0x240026c9   Thumb Code    46  stm32h7xx_hal_cortex.o(.text)
+    HAL_MPU_Disable                          0x240026f9   Thumb Code    26  stm32h7xx_hal_cortex.o(.text)
+    HAL_MPU_Enable                           0x24002719   Thumb Code    32  stm32h7xx_hal_cortex.o(.text)
+    HAL_MPU_ConfigRegion                     0x24002739   Thumb Code    96  stm32h7xx_hal_cortex.o(.text)
+    HAL_NVIC_GetPriorityGrouping             0x24002799   Thumb Code    16  stm32h7xx_hal_cortex.o(.text)
+    HAL_NVIC_GetPriority                     0x240027a9   Thumb Code    88  stm32h7xx_hal_cortex.o(.text)
+    HAL_NVIC_SetPendingIRQ                   0x24002801   Thumb Code    34  stm32h7xx_hal_cortex.o(.text)
+    HAL_NVIC_GetPendingIRQ                   0x24002829   Thumb Code    40  stm32h7xx_hal_cortex.o(.text)
+    HAL_NVIC_ClearPendingIRQ                 0x24002851   Thumb Code    34  stm32h7xx_hal_cortex.o(.text)
+    HAL_NVIC_GetActive                       0x24002879   Thumb Code    40  stm32h7xx_hal_cortex.o(.text)
+    HAL_SYSTICK_CLKSourceConfig              0x240028a1   Thumb Code    24  stm32h7xx_hal_cortex.o(.text)
+    HAL_SYSTICK_IRQHandler                   0x240028b9   Thumb Code     4  stm32h7xx_hal_cortex.o(.text)
+    HAL_SYSTICK_Callback                     0x240028c1   Thumb Code     2  stm32h7xx_hal_cortex.o(.text)
+    HAL_GetCurrentCPUID                      0x240028c9   Thumb Code     4  stm32h7xx_hal_cortex.o(.text)
+    HAL_QSPI_Init                            0x240028d1   Thumb Code   172  stm32h7xx_hal_qspi.o(.text)
+    HAL_QSPI_SetTimeout                      0x24002989   Thumb Code     4  stm32h7xx_hal_qspi.o(.text)
+    HAL_QSPI_DeInit                          0x24002991   Thumb Code    36  stm32h7xx_hal_qspi.o(.text)
+    HAL_QSPI_MspDeInit                       0x240029b9   Thumb Code     2  stm32h7xx_hal_qspi.o(.text)
+    HAL_QSPI_Command                         0x240029c1   Thumb Code   140  stm32h7xx_hal_qspi.o(.text)
+    HAL_QSPI_Command_IT                      0x24002c79   Thumb Code   138  stm32h7xx_hal_qspi.o(.text)
+    HAL_QSPI_Transmit                        0x24002d09   Thumb Code   212  stm32h7xx_hal_qspi.o(.text)
+    HAL_QSPI_Receive                         0x24002de1   Thumb Code   228  stm32h7xx_hal_qspi.o(.text)
+    HAL_QSPI_Transmit_IT                     0x24002ec9   Thumb Code   124  stm32h7xx_hal_qspi.o(.text)
+    HAL_QSPI_Receive_IT                      0x24002f49   Thumb Code   136  stm32h7xx_hal_qspi.o(.text)
+    HAL_QSPI_AutoPolling                     0x24002fd1   Thumb Code   178  stm32h7xx_hal_qspi.o(.text)
+    HAL_QSPI_AutoPolling_IT                  0x24003089   Thumb Code   146  stm32h7xx_hal_qspi.o(.text)
+    HAL_QSPI_MemoryMapped                    0x24003121   Thumb Code   142  stm32h7xx_hal_qspi.o(.text)
+    HAL_QSPI_ErrorCallback                   0x240031b1   Thumb Code     2  stm32h7xx_hal_qspi.o(.text)
+    HAL_QSPI_AbortCpltCallback               0x240031b9   Thumb Code     2  stm32h7xx_hal_qspi.o(.text)
+    HAL_QSPI_CmdCpltCallback                 0x240031c1   Thumb Code     2  stm32h7xx_hal_qspi.o(.text)
+    HAL_QSPI_RxCpltCallback                  0x240031c9   Thumb Code     2  stm32h7xx_hal_qspi.o(.text)
+    HAL_QSPI_TxCpltCallback                  0x240031d1   Thumb Code     2  stm32h7xx_hal_qspi.o(.text)
+    HAL_QSPI_FifoThresholdCallback           0x240031d9   Thumb Code     2  stm32h7xx_hal_qspi.o(.text)
+    HAL_QSPI_StatusMatchCallback             0x240031e1   Thumb Code     2  stm32h7xx_hal_qspi.o(.text)
+    HAL_QSPI_TimeOutCallback                 0x240031e9   Thumb Code     2  stm32h7xx_hal_qspi.o(.text)
+    HAL_QSPI_GetState                        0x240031f1   Thumb Code     6  stm32h7xx_hal_qspi.o(.text)
+    HAL_QSPI_GetError                        0x240031f9   Thumb Code     4  stm32h7xx_hal_qspi.o(.text)
+    HAL_QSPI_Abort                           0x24003201   Thumb Code   106  stm32h7xx_hal_qspi.o(.text)
+    HAL_QSPI_SetFifoThreshold                0x24003271   Thumb Code    72  stm32h7xx_hal_qspi.o(.text)
+    HAL_QSPI_GetFifoThreshold                0x240032b9   Thumb Code    12  stm32h7xx_hal_qspi.o(.text)
+    HAL_QSPI_SetFlashID                      0x240032c9   Thumb Code    64  stm32h7xx_hal_qspi.o(.text)
+    SystemInit                               0x24003309   Thumb Code   218  system_stm32h7xx.o(.text)
+    SystemCoreClockUpdate                    0x240033e9   Thumb Code   300  system_stm32h7xx.o(.text)
+    __aeabi_memset                           0x24003521   Thumb Code    14  memseta.o(.text)
+    __aeabi_memset4                          0x24003521   Thumb Code     0  memseta.o(.text)
+    __aeabi_memset8                          0x24003521   Thumb Code     0  memseta.o(.text)
+    __aeabi_memclr                           0x2400352f   Thumb Code     4  memseta.o(.text)
+    __aeabi_memclr4                          0x2400352f   Thumb Code     0  memseta.o(.text)
+    __aeabi_memclr8                          0x2400352f   Thumb Code     0  memseta.o(.text)
+    _memset$wrapper                          0x24003533   Thumb Code    18  memseta.o(.text)
+    D1CorePrescTable                         0x24003544   Data          16  system_stm32h7xx.o(.rodata.D1CorePrescTable)
+    uwTickFreq                               0x24003558   Data           1  stm32h7xx_hal.o(.data..L_MergedGlobals)
+    uwTickPrio                               0x2400355c   Data           4  stm32h7xx_hal.o(.data..L_MergedGlobals)
+    SystemCoreClock                          0x24003560   Data           4  system_stm32h7xx.o(.data..L_MergedGlobals)
+    SystemD2Clock                            0x24003564   Data           4  system_stm32h7xx.o(.data..L_MergedGlobals)
+    StorageInfo                              0x24003568   Data         200  dev_inf.o(.rodata.StorageInfo)
+    hqspi                                    0x24003568   Data          76  qspi_w25q64.o(.bss.hqspi)
+    uwTick                                   0x240035b4   Data           4  stm32h7xx_hal.o(.bss.uwTick)
+
+
+
+==============================================================================
+
+Memory Map of the image
+
+  Image entry point : Not specified.
+
+  Load Region FLASH_LOADER (Base: 0x24000000, Size: 0x00003568, Max: 0xffffffff, PI)
+
+    Execution Region PrgCode (Exec base: 0x24000000, Load base: 0x24000000, Size: 0x00003554, Max: 0xffffffff, PI)
+
+    Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x24000000   0x24000000   0x0000021e   Code   RO            1    .text               loader_src.o
+    0x2400021e   0x2400021e   0x00000002   PAD
+    0x24000220   0x24000220   0x000000e8   Code   RO           15    .text               systemconfig.o
+    0x24000308   0x24000308   0x00000d5c   Code   RO           23    .text               qspi_w25q64.o
+    0x24001064   0x24001064   0x00000004   PAD
+    0x24001068   0x24001068   0x000006d2   Code   RO           33    .text               stm32h7xx_hal.o
+    0x2400173a   0x2400173a   0x00000006   PAD
+    0x24001740   0x24001740   0x00000b12   Code   RO           43    .text               stm32h7xx_hal_rcc.o
+    0x24002252   0x24002252   0x00000006   PAD
+    0x24002258   0x24002258   0x0000035a   Code   RO           52    .text               stm32h7xx_hal_gpio.o
+    0x240025b2   0x240025b2   0x00000006   PAD
+    0x240025b8   0x240025b8   0x00000314   Code   RO           61    .text               stm32h7xx_hal_cortex.o
+    0x240028cc   0x240028cc   0x00000004   PAD
+    0x240028d0   0x240028d0   0x00000a38   Code   RO           70    .text               stm32h7xx_hal_qspi.o
+    0x24003308   0x24003308   0x00000218   Code   RO           78    .text               system_stm32h7xx.o
+    0x24003520   0x24003520   0x00000024   Code   RO           90    .text               mc_w.l(memseta.o)
+    0x24003544   0x24003544   0x00000010   Data   RO           80    .rodata.D1CorePrescTable  system_stm32h7xx.o
+
+
+    Execution Region PrgData (Exec base: 0x24003554, Load base: 0x24003554, Size: 0x00000064, Max: 0xffffffff, PI)
+
+    Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x24003554   0x24003554   0x00000004   Data   RW           93    PDT$$ptr            anon$$obj.o
+    0x24003558   0x24003558   0x00000008   Data   RW           36    .data..L_MergedGlobals  stm32h7xx_hal.o
+    0x24003560   0x24003560   0x00000008   Data   RW           81    .data..L_MergedGlobals  system_stm32h7xx.o
+    0x24003568        -       0x0000004c   Zero   RW           25    .bss.hqspi          qspi_w25q64.o
+    0x240035b4        -       0x00000004   Zero   RW           35    .bss.uwTick         stm32h7xx_hal.o
+
+
+
+  Load Region DEVICE_INFO (Base: 0x24003568, Size: 0x000000c8, Max: 0xffffffff, PI)
+
+    Execution Region DevInfo (Exec base: 0x24003568, Load base: 0x24003568, Size: 0x000000c8, Max: 0xffffffff, PI)
+
+    Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x24003568   0x24003568   0x00000000   Code   RO            9    .text               dev_inf.o
+    0x24003568   0x24003568   0x000000c8   Data   RO           10    .rodata.StorageInfo  dev_inf.o
+
+
+==============================================================================
+
+Image component sizes
+
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Object Name
+
+         0          0        200          0          0        744   dev_inf.o
+       542          6          0          0          0       3173   loader_src.o
+      3420          0          0          0         76      19468   qspi_w25q64.o
+      1746          0          0          8          4      14060   stm32h7xx_hal.o
+       788          0          0          0          0      11536   stm32h7xx_hal_cortex.o
+       858          0          0          0          0       6745   stm32h7xx_hal_gpio.o
+      2616          0          0          0          0      13428   stm32h7xx_hal_qspi.o
+      2834         16          0          0          0       9889   stm32h7xx_hal_rcc.o
+       536         12         16          8          0       5820   system_stm32h7xx.o
+       232          0          0          0          0       2998   systemconfig.o
+
+    ----------------------------------------------------------------------
+     13600         34        216         20         80      87861   Object Totals
+         0          0          0          4          0          0   (incl. Generated)
+        28          0          0          0          0          0   (incl. Padding)
+
+    ----------------------------------------------------------------------
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Library Member Name
+
+        36          0          0          0          0        108   memseta.o
+
+    ----------------------------------------------------------------------
+        36          0          0          0          0        108   Library Totals
+         0          0          0          0          0          0   (incl. Padding)
+
+    ----------------------------------------------------------------------
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Library Name
+
+        36          0          0          0          0        108   mc_w.l
+
+    ----------------------------------------------------------------------
+        36          0          0          0          0        108   Library Totals
+
+    ----------------------------------------------------------------------
+
+==============================================================================
+
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   
+
+     13636         34        216         20         80      87809   Grand Totals
+     13636         34        216         20         80      87809   ELF Image Totals
+     13636         34        216         20          0          0   ROM Totals
+
+==============================================================================
+
+    Total RO  Size (Code + RO Data)                13852 (  13.53kB)
+    Total RW  Size (RW Data + ZI Data)               100 (   0.10kB)
+    Total ROM Size (Code + RO Data + RW Data)      13872 (  13.55kB)
+
+==============================================================================
+
